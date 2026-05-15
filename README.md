@@ -68,12 +68,6 @@ This project is created to:
 
 ---
 
-## 📸 Preview
-
-*(Add your project screenshot here)*
-
----
-
 ## 🙌 Author
 
 **Sanika Patil**
